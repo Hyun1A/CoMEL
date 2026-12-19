@@ -1,0 +1,5 @@
+data/
+output*/
+logs*/
+__pycache__/
+*.pt
